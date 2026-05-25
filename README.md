@@ -23,15 +23,19 @@ That single command:
 - starts the Angular dev server
 - starts an nginx proxy on `http://localhost:8080`
 
-| Service              | URL                                                |
-| -------------------- | -------------------------------------------------- |
-| Web app (via proxy)  | http://localhost:8080                              |
-| API (via proxy)      | http://localhost:8080/api/v1                       |
-| API (direct)         | http://localhost:3000                              |
-| Swagger / OpenAPI    | http://localhost:3000/api/docs                     |
-| Health check         | http://localhost:3000/health                       |
-| Postgres             | `localhost:5432` (user `ticket`, password `ticket`)|
-| Redis                | `localhost:6379`                                   |
+| Service                     | URL                                                |
+| --------------------------- | -------------------------------------------------- |
+| Web app (via proxy)         | http://localhost:8080                              |
+| Web app (Angular dev server)| http://localhost:4200  *(proxies /api → API)*      |
+| API (via proxy)             | http://localhost:8080/api/v1                       |
+| API (direct)                | http://localhost:3000                              |
+| Swagger / OpenAPI           | http://localhost:3000/api/docs                     |
+| Health check                | http://localhost:3000/health                       |
+| Postgres                    | `localhost:5432` (user `ticket`, password `ticket`)|
+| Redis                       | `localhost:6380`                                   |
+
+Either `:8080` (the nginx reverse proxy) or `:4200` (the Angular dev server
+with a built-in `/api` proxy) works as a single entry point.
 
 To stop everything: `docker compose down` (use `down -v` to wipe volumes).
 
