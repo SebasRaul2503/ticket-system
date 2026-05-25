@@ -1,0 +1,14 @@
+{
+  "name": "@ticket-system/eslint-config",
+  "version": "0.1.0",
+  "private": true,
+  "main": "index.js",
+  "files": [
+    "index.js",
+    "nestjs.js",
+    "angular.js"
+  ],
+  "peerDependencies": {
+    "eslint": "^9.0.0"
+  }
+}
