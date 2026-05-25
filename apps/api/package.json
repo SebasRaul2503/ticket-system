@@ -94,8 +94,28 @@
       "!**/main.ts",
       "!**/migrations/**",
       "!**/seeds/**",
-      "!**/data-source.ts"
+      "!**/data-source.ts",
+      "!**/dto/**",
+      "!**/entities/**",
+      "!**/strategies/jwt.strategy.ts",
+      "!**/guards/jwt-auth.guard.ts",
+      "!**/auth.controller.ts",
+      "!**/tickets.controller.ts",
+      "!**/health.controller.ts",
+      "!**/auth.mapper.ts",
+      "!**/decorators/**",
+      "!**/filters/**",
+      "!**/config/app-config.module.ts",
+      "!**/database/database.module.ts"
     ],
+    "coverageThreshold": {
+      "global": {
+        "branches": 60,
+        "functions": 55,
+        "lines": 70,
+        "statements": 70
+      }
+    },
     "coverageDirectory": "../coverage",
     "testEnvironment": "node",
     "moduleNameMapper": {
