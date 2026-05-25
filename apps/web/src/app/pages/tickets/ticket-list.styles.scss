@@ -1,0 +1,86 @@
+:host { display: block; }
+
+.page-head {
+  display: flex; align-items: center; justify-content: space-between;
+  margin-bottom: var(--space-4);
+}
+.page-head h1 { margin: 0; font-size: 1.6rem; }
+.page-head .primary {
+  background: var(--color-primary); color: white;
+  padding: 8px 14px; border-radius: var(--radius-md); font-weight: 600;
+}
+
+.filters {
+  display: flex; gap: var(--space-2); margin-bottom: var(--space-4);
+}
+.filters input, .filters select, .filters button {
+  padding: 8px 12px;
+  border-radius: var(--radius-md);
+  background: var(--color-surface-alt);
+  border: 1px solid var(--color-border);
+  color: var(--color-text);
+  font: inherit;
+}
+.filters input { flex: 1; min-width: 220px; }
+.filters button {
+  background: var(--color-primary); color: white; border-color: transparent; cursor: pointer;
+  &:disabled { opacity: 0.6; cursor: not-allowed; }
+}
+
+.tickets {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+}
+.tickets th, .tickets td {
+  padding: 10px 12px;
+  border-bottom: 1px solid var(--color-border);
+  text-align: left;
+  font-size: 0.92rem;
+}
+.tickets thead {
+  background: var(--color-surface-alt);
+  font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.05em;
+  color: var(--color-text-muted);
+}
+.tickets tbody tr {
+  cursor: pointer;
+}
+.tickets tbody tr:hover { background: var(--color-surface-alt); }
+.tickets td.num { color: var(--color-text-muted); font-variant-numeric: tabular-nums; }
+.muted { color: var(--color-text-muted); }
+.error { color: var(--color-danger); }
+
+.badge {
+  display: inline-block;
+  padding: 2px 8px;
+  font-size: 0.75rem;
+  border-radius: 999px;
+  border: 1px solid var(--color-border);
+  background: var(--color-surface-alt);
+  text-transform: capitalize;
+}
+.badge.status-open          { background: rgba(99,102,241,0.15);  border-color: rgba(99,102,241,0.4); }
+.badge.status-in_progress   { background: rgba(245,158,11,0.15);  border-color: rgba(245,158,11,0.4); }
+.badge.status-pending       { background: rgba(168,162,158,0.15); }
+.badge.status-resolved      { background: rgba(16,185,129,0.15);  border-color: rgba(16,185,129,0.4); }
+.badge.status-closed        { background: rgba(100,100,100,0.2); color: var(--color-text-muted); }
+.badge.status-cancelled     { background: rgba(239,68,68,0.12);   border-color: rgba(239,68,68,0.4); }
+.badge.prio-urgent          { background: rgba(239,68,68,0.18);   border-color: rgba(239,68,68,0.5); color: #fecaca; }
+.badge.prio-high            { background: rgba(245,158,11,0.18);  border-color: rgba(245,158,11,0.5); color: #fde68a; }
+.badge.prio-medium          { background: rgba(99,102,241,0.15); }
+.badge.prio-low             { background: rgba(148,163,184,0.15); color: var(--color-text-muted); }
+
+.pager {
+  display: flex; align-items: center; gap: var(--space-3);
+  margin-top: var(--space-4); justify-content: center;
+}
+.pager button {
+  padding: 6px 14px; border-radius: var(--radius-md);
+  background: var(--color-surface-alt); border: 1px solid var(--color-border);
+  color: var(--color-text); cursor: pointer; font: inherit;
+}
+.pager button:disabled { opacity: 0.5; cursor: not-allowed; }

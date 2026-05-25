@@ -28,9 +28,17 @@ export const routes: Routes = [
       {
         path: 'tickets',
         loadComponent: () =>
-          import('./pages/tickets/tickets-placeholder.component').then(
-            (m) => m.TicketsPlaceholderComponent,
-          ),
+          import('./pages/tickets/ticket-list.component').then((m) => m.TicketListComponent),
+      },
+      {
+        path: 'tickets/new',
+        loadComponent: () =>
+          import('./pages/tickets/ticket-create.component').then((m) => m.TicketCreateComponent),
+      },
+      {
+        path: 'tickets/:id',
+        loadComponent: () =>
+          import('./pages/tickets/ticket-detail.component').then((m) => m.TicketDetailComponent),
       },
     ],
   },
