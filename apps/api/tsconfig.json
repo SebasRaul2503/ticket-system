@@ -5,8 +5,8 @@
     "rootDir": "./src",
     "baseUrl": "./",
     "paths": {
-      "@ticket-system/shared": ["../../packages/shared/src"],
-      "@ticket-system/shared/*": ["../../packages/shared/src/*"]
+      "@ticket-system/shared": ["../../packages/shared/dist/index"],
+      "@ticket-system/shared/*": ["../../packages/shared/dist/*"]
     }
   },
   "include": ["src/**/*", "test/**/*"],

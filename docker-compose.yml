@@ -72,6 +72,8 @@ services:
       BCRYPT_ROUNDS: ${BCRYPT_ROUNDS:-10}
       RUN_MIGRATIONS_ON_BOOT: "true"
       RUN_SEED_ON_BOOT: ${RUN_SEED_ON_BOOT:-true}
+      SEED_DEMO_TENANT: ${SEED_DEMO_TENANT:-true}
+      SEED_DEMO_PASSWORD: ${SEED_DEMO_PASSWORD:-ChangeMe!123}
     ports:
       - "${API_HOST_PORT:-3000}:3000"
     volumes:
