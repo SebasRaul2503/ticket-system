@@ -3,10 +3,12 @@ import { ApiTags } from '@nestjs/swagger';
 import { SkipThrottle } from '@nestjs/throttler';
 import { InjectDataSource } from '@nestjs/typeorm';
 import { DataSource } from 'typeorm';
+import { Public } from '../auth/decorators/public.decorator';
 
 @ApiTags('health')
 @Controller('health')
 @SkipThrottle()
+@Public()
 export class HealthController {
   constructor(@InjectDataSource() private readonly dataSource: DataSource) {}
 
